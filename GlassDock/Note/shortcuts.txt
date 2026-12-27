@@ -1,0 +1,29 @@
+Windows key | All my apps
+Win+X | Tools menu
+Win+1 to 9 | Open dock app
+Ctrl+Shift+Esc | Task Manager
+Alt+Tab | Switch windows
+Win+Tab | See every window
+Win+D | Show desktop
+Win+E | Files
+Win+Left / Right | Snap to a side
+Win+Shift+S | Screenshot
+Win+V | Clipboard history
+Win+A | Wi-Fi, sound, brightness
+Win+L | Lock
+Ctrl+Alt+B | Windows taskbar
+Ctrl+Alt+G | Switch glass style
+Ctrl+Alt+N | Hide / show this note
+ | 
+ON THE DOCK | 
++ | Add or remove apps
+Drag onto dock | Adds it too
+Diagonal arrows | Show every app
+Scroll | See more apps
+Right-click app | Close, move, unpin
+Right-click grid | Tools menu
+^ | Background apps
+Right-click ^ | Scripts, eject USB
+Scroll speaker | Volume
+Small screen | Peek at the desktop
+Click this note to add your own.

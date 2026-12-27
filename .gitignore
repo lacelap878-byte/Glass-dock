@@ -1,0 +1,10 @@
+# made on each computer while GlassDock runs: private, never share
+GlassDock/Apps/*
+!GlassDock/Apps/.gitkeep
+GlassDock/@Resources/Icons/*
+!GlassDock/@Resources/Icons/.gitkeep
+GlassDock/@Resources/glass*.bmp
+GlassDock/@Resources/pins.txt
+GlassDock/@Resources/usage.ini
+GlassDock/@Resources/running.txt
+GlassDock/@Resources/errors.log
